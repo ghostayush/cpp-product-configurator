@@ -90,7 +90,7 @@ Chassis (Compact/Standard/HeavyDuty), Engine (I4/V6/V8), Cooling
 - Add a price-rules layer (discounts, bundle pricing) as another
   strategy class operating on `Configuration`.
 
-## Resume bullet (for reference)
+## (for reference)
 
 > Built a C++17 rule-based product configuration engine (CPQ-style) with
 > a SQLite-backed repository layer; implemented an extensible Strategy
